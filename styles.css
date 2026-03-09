@@ -1,0 +1,66 @@
+<link rel="stylesheet" type="text/css" href="styles.css">
+body {
+
+    font-family: Arial, sans-serif;
+}
+
+.post {
+    width: 400px;
+    margin: 0 auto;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.post-header, .post-icons, .post-likes, .post-body {
+    padding: 10px;
+    
+}
+
+.post-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.user-info strong {
+    font-size: 14px;
+}
+
+.post-img img {
+    width: 100%;
+    height: auto;
+}
+
+.post-icons {
+    display: flex;
+    justify-content: space-between;
+}
+
+.left-icons {
+    display: flex;
+    gap: 10px;
+}
+
+.material-symbols-outlined {
+    font-size: 24px;
+    cursor: pointer;
+}
+
+.post-likes p {
+    margin: 0;
+    font-size: 14px;
+}
+
+.post-body p {
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.4;
+}
+
+.fa-html5 {
+    font-size: 30px; 
+    color: black; 
+
+
+}
